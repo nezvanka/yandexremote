@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Yandex Remote Control",
+  "version": "1.0",
+  "permissions": ["tabs"],
+  "content_scripts": [
+    {
+      "matches": ["*://music.yandex.ru/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "host_permissions": [
+    "http://127.0.0*",
+    "http://localhost/*",
+    "http://10.185.47*"
+  ]
+}
